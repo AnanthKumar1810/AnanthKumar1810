@@ -8,9 +8,13 @@
 
 ## About me
 
-I’m **S. Ananth Kumar**, a computer science student at **MVGR College of Engineering**. I build multilingual voice apps and AI agents that help developers test code changes.
+I’m **S. Ananth Kumar**, a B.Tech student at **MVGR College of Engineering, Vizianagaram**, studying computer science with a focus on cybersecurity and blockchain technology. I build **multilingual voice applications, software engineering agents and computer vision systems**.
 
-Two questions guide my current work. How can a voice assistant tell when someone is thinking mid-sentence? How can a coding agent catch a broken API request when the unit tests still pass?
+In [GestureLED](https://github.com/AnanthKumar1810/GestureLED-), a webcam tracks my hand and an ESP32 switches an LED on or off when I pinch my fingers together. In [Footfall Lab](https://github.com/AnanthKumar1810/footfall-lab), the harder question is whether someone actually crossed a line or just turned around. I built a way to replay each counted event and inspect the track behind it.
+
+That same question comes up in my AI projects. **How can someone check what the system decided?** A mechanic can review a spoken price correction before saving it. A developer can inspect a proposed patch and see which tests passed.
+
+Right now, I’m exploring how voice assistants can give people time to think mid-answer and how coding agents can detect API failures that unit tests miss.
 
 ## Featured projects
 
@@ -45,6 +49,25 @@ Two questions guide my current work. How can a voice assistant tell when someone
 </tr>
 </table>
 
+## How I evaluate my work
+
+- **Speech recognition** · I compared two speech models on the same [24 Hindi and Telugu recordings](https://github.com/AnanthKumar1810/Interview-mirror-ai/blob/main/docs/ENGINEERING_ASR_EVALUATION_2026-11-13.md). I kept first-attempt failures and timings separate from retries. The clips contain read speech, so conversational pauses and interruptions are still open questions.
+- **Code repair** · In [AgentForge’s five-repository benchmark](https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md), I check that the original tests pass, introduce a regression and confirm that the tests catch it before evaluating a repair.
+- **Speech timing** · In [Contrastive Speech Analysis](https://github.com/AnanthKumar1810/trackc-speech-analysis), I align two recordings of the same words and compare pauses, duration and energy. Controlled audio edits let me check whether the system locates the change.
+
+<details>
+<summary><b>Explore more of my work in machine learning, developer tools and robotics</b></summary>
+
+| Area | What I built |
+| --- | --- |
+| On-device vision | [VisionGuard](https://github.com/AnanthKumar1810/visionguard-dr-grading) explores how to compress an EfficientNet model into MobileNetV3 for retinal image grading on Android. |
+| Satellite imagery | [ReliefLens](https://github.com/AnanthKumar1810/relieflens) compares before-and-after images to flag possible building damage for human review. |
+| Search and retrieval | [Search Ranking](https://github.com/AnanthKumar1810/ML-Search-Ranking) ranks documents with LambdaMART. [EP Copilot](https://github.com/AnanthKumar1810/ep-copilot) retrieves answers from ONNX Runtime documentation. |
+| Developer tools | [Nightshift CI](https://github.com/AnanthKumar1810/nightshift-ci) investigates failed builds. [VeriGate-UI](https://github.com/AnanthKumar1810/VeriGate-UI) generates synthetic tasks for testing whether an agent can verify that an action succeeded. |
+| Hardware and robotics | I’ve worked on [ESP32 irrigation monitoring](https://github.com/AnanthKumar1810/smart-irrigation-esp32) and modelled a [differential-drive robot](https://github.com/AnanthKumar1810/ros2-differential-drive-description) in ROS 2 using URDF and Xacro. |
+
+</details>
+
 ## Technology stack
 
 <table>
@@ -65,4 +88,6 @@ Two questions guide my current work. How can a voice assistant tell when someone
 
 ## Connect with me
 
-Working on voice AI, model evaluation or developer tools? [Email me](mailto:sananthkumar3@gmail.com) or [browse my repositories](https://github.com/AnanthKumar1810?tab=repositories).
+I’m looking for research and engineering internships in voice AI, computer vision and AI agents. If you’re working on one of these problems, I’d like to hear how you evaluate your systems.
+
+[Email me](mailto:sananthkumar3@gmail.com) or [browse my repositories](https://github.com/AnanthKumar1810?tab=repositories).
