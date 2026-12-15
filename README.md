@@ -1,33 +1,66 @@
-<div align="center">
+<img src="./assets/intro.svg" width="100%" alt="S. Ananth Kumar — Voice AI and software agents" />
 
-# S. Ananth Kumar
+<p align="center">
+<a href="https://api-migrant-ps04.vercel.app/"><b>Live demo</b></a> &nbsp; · &nbsp;
+<a href="https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md"><b>Repair benchmark</b></a> &nbsp; · &nbsp;
+<a href="mailto:sananthkumar3@gmail.com"><b>Email me</b></a>
+</p>
 
-**Voice AI · Software engineering agents**
+## About me
 
-[Try the invoice demo](https://api-migrant-ps04.vercel.app/) &nbsp; · &nbsp; [Explore the repair benchmark](https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md)
+I’m **S. Ananth Kumar**, a computer science student at **MVGR College of Engineering**. I build multilingual voice apps and AI agents that help developers test code changes.
 
-</div>
+Two questions guide my current work. How can a voice assistant tell when someone is thinking mid-sentence? How can a coding agent catch a broken API request when the unit tests still pass?
 
-I study computer science at MVGR College of Engineering. I build tools that turn speech into actions and help developers review code changes. A question I keep coming back to is **how can someone check what an AI system is about to do?**
+## Featured projects
 
-## Featured project
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AnanthKumar1810/api-migrant-ps04">API Migrant</a></h3>
+<p>An invoice test passes, yet the billing API rejects the request. Trace a renamed field to the Python call that needs fixing.</p>
+<p><sub>OpenAPI · Python</sub></p>
+<a href="https://api-migrant-ps04.vercel.app/"><b>Try the invoice demo →</b></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AnanthKumar1810/Interview-mirror-ai">InterviewMirror AI</a></h3>
+<p>Practise interviews in English, Hindi or Telugu. Speak your answers and review feedback based on the transcript.</p>
+<p><sub>React · FastAPI · Gnani</sub></p>
+<a href="https://github.com/AnanthKumar1810/Interview-mirror-ai#readme"><b>Explore the voice pipeline →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AnanthKumar1810/agentforge">AgentForge</a></h3>
+<p>Follow a Python repair from the proposed edit to the test results. See which fixes worked across five repositories.</p>
+<p><sub>Ollama · Docker · pytest</sub></p>
+<a href="https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md"><b>Read the benchmark →</b></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AnanthKumar1810/KaarigarVani">KaarigarVani</a></h3>
+<p>Dictate parts and labour in Telugu or English, confirm the job card, then hear the amount due.</p>
+<p><sub>Python · Speech recognition</sub></p>
+<a href="https://github.com/AnanthKumar1810/KaarigarVani#readme"><b>Run the workshop demo →</b></a>
+</td>
+</tr>
+</table>
 
-<img src="https://raw.githubusercontent.com/AnanthKumar1810/api-migrant-ps04/main/docs/img/api-migrant.svg" width="48" align="right" alt="API Migrant logo" />
+## Technology stack
 
-### [API Migrant](https://github.com/AnanthKumar1810/api-migrant-ps04)
+<table>
+<tr>
+<td width="33%" align="center"><b>Machine learning</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=py,pytorch,opencv&amp;theme=dark" alt="Python, PyTorch, OpenCV" /><br/><sub>Python, PyTorch, OpenCV</sub></td>
+<td width="33%" align="center"><b>Web and data</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=fastapi,react,sqlite&amp;theme=dark" alt="FastAPI, React, SQLite" /><br/><sub>FastAPI, React, SQLite</sub></td>
+<td width="33%" align="center"><b>Development</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=docker,git,linux&amp;theme=dark" alt="Docker, Git, Linux" /><br/><sub>Docker, Git, Linux</sub></td>
+</tr>
+</table>
 
-An invoice test passes, but the billing API rejects the request. The API renamed `customer_name` to `customer_display_name`, and the old name also appears in an unrelated internal label.
+## GitHub activity
 
-API Migrant compares the OpenAPI contracts, traces the field to the Python request, and shows the proposed patch for review.
+Weekly contributions · 21 September – 13 December 2026
 
-> **Try it** &nbsp; Open [Migration Studio](https://api-migrant-ps04.vercel.app/) and select **Try invoice sample**. Check which use of `customer_name` changes and which stays untouched.
+<img src="./assets/activity-2026-12-13.svg" width="100%" alt="299 contributions on 46 active days. Longest streak of 10 days. Weekly totals were 0, 20, 0, 54, 33, 45, 2, 14, 7, 11, 32 and 81." />
 
-## More projects
+## Connect with me
 
-| Project | What it does |
-| :--- | :--- |
-| **[InterviewMirror AI](https://github.com/AnanthKumar1810/Interview-mirror-ai)** | Runs practice interviews in English, Hindi, and Telugu and gives feedback based on the transcript. |
-| **[KaarigarVani](https://github.com/AnanthKumar1810/KaarigarVani)** | Lets mechanics dictate parts, labour, and payments in Telugu or English, then review each change before saving it. |
-| **[AgentForge](https://github.com/AnanthKumar1810/agentforge)** | Proposes Python repairs, runs tests in Docker, and records the results of each attempt. |
-
-I’m currently exploring how voice assistants can distinguish a pause from the end of an answer, and how to catch code changes that pass tests but break real requests.
+Working on voice AI, model evaluation or developer tools? [Email me](mailto:sananthkumar3@gmail.com) or [browse my repositories](https://github.com/AnanthKumar1810?tab=repositories).
