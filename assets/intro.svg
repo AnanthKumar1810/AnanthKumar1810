@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+<title>S. Ananth Kumar — Voice AI and software agents</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#061124"/><stop offset="1" stop-color="#0c2443"/></linearGradient>
+<linearGradient id="flow"><stop stop-color="#0c2545"/><stop offset=".4" stop-color="#25edff"/><stop offset="1" stop-color="#5286ff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#79eaff" opacity=".19"/></pattern>
+<clipPath id="type"><rect width="480" height="48" class="typed"/></clipPath>
+<style>@media (prefers-reduced-motion:no-preference){.typed{animation:write 2.4s steps(30,end) both}.cursor{animation:blink .8s step-end 5}}@keyframes write{from{width:0px}to{width:480px}}@keyframes blink{50%{opacity:0}}</style>
+</defs>
+<rect width="1080" height="300" rx="22" fill="url(#bg)"/>
+<rect x="560" width="520" height="300" rx="22" fill="url(#dots)"/>
+<g fill="none" stroke-width="1.6"><path d="M550 138 C660 138 690 -178 815 138 S990 70 1100 135" stroke="#98fbff" opacity="0.62"/>
+<path d="M550 139.3 C660 139.3 690 -166 815 139.3 S990 79 1100 137" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 140.6 C660 140.6 690 -154 815 140.6 S990 88 1100 139" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 141.9 C660 141.9 690 -142 815 141.9 S990 97 1100 141" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 143.2 C660 143.2 690 -130 815 143.2 S990 106 1100 143" stroke="#98fbff" opacity="0.62"/>
+<path d="M550 144.5 C660 144.5 690 -118 815 144.5 S990 115 1100 145" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 145.8 C660 145.8 690 -106 815 145.8 S990 124 1100 147" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 147.1 C660 147.1 690 -94 815 147.1 S990 133 1100 149" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 148.4 C660 148.4 690 -82 815 148.4 S990 142 1100 151" stroke="#98fbff" opacity="0.62"/>
+<path d="M550 149.7 C660 149.7 690 -70 815 149.7 S990 151 1100 153" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 151 C660 151 690 -58 815 151 S990 160 1100 155" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 152.3 C660 152.3 690 -46 815 152.3 S990 169 1100 157" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 153.6 C660 153.6 690 -34 815 153.6 S990 178 1100 159" stroke="#98fbff" opacity="0.62"/>
+<path d="M550 154.9 C660 154.9 690 -22 815 154.9 S990 187 1100 161" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 156.2 C660 156.2 690 -10 815 156.2 S990 196 1100 163" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 157.5 C660 157.5 690 2 815 157.5 S990 205 1100 165" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 158.8 C660 158.8 690 14 815 158.8 S990 214 1100 167" stroke="#98fbff" opacity="0.62"/>
+<path d="M550 160.1 C660 160.1 690 26 815 160.1 S990 223 1100 169" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 161.4 C660 161.4 690 38 815 161.4 S990 232 1100 171" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 162.7 C660 162.7 690 50 815 162.7 S990 241 1100 173" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 164 C660 164 690 62 815 164 S990 250 1100 175" stroke="#98fbff" opacity="0.62"/>
+<path d="M550 165.3 C660 165.3 690 74 815 165.3 S990 259 1100 177" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 166.6 C660 166.6 690 86 815 166.6 S990 268 1100 179" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 167.9 C660 167.9 690 98 815 167.9 S990 277 1100 181" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 169.2 C660 169.2 690 110 815 169.2 S990 286 1100 183" stroke="#98fbff" opacity="0.62"/>
+<path d="M550 170.5 C660 170.5 690 122 815 170.5 S990 295 1100 185" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 171.8 C660 171.8 690 134 815 171.8 S990 304 1100 187" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 173.1 C660 173.1 690 146 815 173.1 S990 313 1100 189" stroke="url(#flow)" opacity="0.82"/>
+<path d="M550 174.4 C660 174.4 690 158 815 174.4 S990 322 1100 191" stroke="#98fbff" opacity="0.62"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><path stroke="#48edff" stroke-width="4" d="M56 72h45"/><text x="119" y="79" font-size="19" letter-spacing="4" font-weight="bold" fill="#77efff">AI ENGINEERING</text>
+<text x="52" y="162" font-size="64" font-weight="700" letter-spacing="-2" fill="#f2f8ff">S. Ananth Kumar</text></g>
+<g transform="translate(56 193)" font-family="monospace" font-size="26" fill="#63edff"><text y="30">&gt;</text><g transform="translate(32)" clip-path="url(#type)"><text y="30" textLength="448" lengthAdjust="spacingAndGlyphs">Voice AI and software agents</text><path class="cursor" stroke="#65eeff" stroke-width="3" d="M460 6v29"/></g></g>
+</svg>
