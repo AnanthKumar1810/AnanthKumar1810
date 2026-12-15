@@ -57,9 +57,11 @@ Two questions guide my current work. How can a voice assistant tell when someone
 
 ## GitHub activity
 
-Weekly contributions · 21 September – 13 December 2026
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AnanthKumar1810&amp;theme=dark&amp;hide_border=true&amp;background=091A32&amp;ring=4DEDFC&amp;fire=4DEDFC&amp;currStreakLabel=70F2FF&amp;sideLabels=BED4E6&amp;dates=BED4E6&amp;border_radius=12" width="540" alt="GitHub total contributions, current streak and longest streak" />
+</p>
 
-<img src="./assets/activity-2026-12-13.svg" width="100%" alt="299 contributions on 46 active days. Longest streak of 10 days. Weekly totals were 0, 20, 0, 54, 33, 45, 2, 14, 7, 11, 32 and 81." />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnanthKumar1810&amp;theme=github_dark" width="100%" alt="GitHub contribution activity over the past year" />
 
 ## Connect with me
 
