@@ -1,62 +1,43 @@
-<img src="./assets/intro.svg" width="100%" alt="S. Ananth Kumar — Voice AI and software agents" />
+<img src="./assets/signal.svg" width="100%" alt="S. Ananth Kumar — Voice AI, software agents and computer vision" />
 
 <p align="center">
-<a href="https://api-migrant-ps04.vercel.app/"><b>Live demo</b></a> &nbsp; · &nbsp;
-<a href="https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md"><b>Repair benchmark</b></a> &nbsp; · &nbsp;
-<a href="mailto:sananthkumar3@gmail.com"><b>Email me</b></a>
+  <a href="https://api-migrant-ps04.vercel.app/"><b>Try API Migrant ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/AnanthKumar1810/Interview-mirror-ai"><b>Explore InterviewMirror</b></a> &nbsp; · &nbsp;
+  <a href="mailto:sananthkumar3@gmail.com"><b>Get in touch</b></a>
 </p>
 
-## About me
+**How long should an AI interviewer wait when you pause mid-answer?** That’s what I’m working on in InterviewMirror. Answer too soon and it cuts you off. Wait too long and the conversation feels awkward.
 
-I’m **S. Ananth Kumar**, a B.Tech student at **MVGR College of Engineering, Vizianagaram**, studying computer science with a focus on cybersecurity and blockchain technology. I build **multilingual voice applications, software engineering agents and computer vision systems**.
+I’m a computer science student at **MVGR College of Engineering, Vizianagaram**. I build multilingual voice tools and agents that test code changes. I’m open to research and engineering internships.
 
-In [GestureLED](https://github.com/AnanthKumar1810/GestureLED-), a webcam tracks my hand and an ESP32 switches an LED on or off when I pinch my fingers together. In [Footfall Lab](https://github.com/AnanthKumar1810/footfall-lab), the harder question is whether someone actually crossed a line or just turned around. I built a way to replay each counted event and inspect the track behind it.
+## Selected work
 
-That same question comes up in my AI projects. **How can someone check what the system decided?** A mechanic can review a spoken price correction before saving it. A developer can inspect a proposed patch and see which tests passed.
+### [InterviewMirror AI](https://github.com/AnanthKumar1810/Interview-mirror-ai) &nbsp; · &nbsp; Multilingual interviews
 
-Right now, I’m exploring how voice assistants can give people time to think mid-answer and how coding agents can detect API failures that unit tests miss.
+Practise an interview in English, Hindi or Telugu and review feedback against your transcript. I compared two speech recognition configurations on **24 Hindi and Telugu read-speech clips**, tracking first attempts separately from retries. Spontaneous pauses and interruptions are the next test.
 
-## Featured projects
+[Read the speech evaluation →](https://github.com/AnanthKumar1810/Interview-mirror-ai/blob/main/docs/ENGINEERING_ASR_EVALUATION_2026-11-13.md) &nbsp; · &nbsp; `LiveKit` `FastAPI` `React`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AnanthKumar1810/api-migrant-ps04">API Migrant</a></h3>
-<p>An invoice test passes, yet the billing API rejects the request. Trace a renamed field to the Python call that needs fixing.</p>
-<p><sub>OpenAPI · Python</sub></p>
-<a href="https://api-migrant-ps04.vercel.app/"><b>Try the invoice demo →</b></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AnanthKumar1810/Interview-mirror-ai">InterviewMirror AI</a></h3>
-<p>Practise interviews in English, Hindi or Telugu. Speak your answers and review feedback based on the transcript.</p>
-<p><sub>React · FastAPI · Gnani</sub></p>
-<a href="https://github.com/AnanthKumar1810/Interview-mirror-ai#readme"><b>Explore the voice pipeline →</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AnanthKumar1810/agentforge">AgentForge</a></h3>
-<p>Follow a Python repair from the proposed edit to the test results. See which fixes worked across five repositories.</p>
-<p><sub>Ollama · Docker · pytest</sub></p>
-<a href="https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md"><b>Read the benchmark →</b></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/AnanthKumar1810/KaarigarVani">KaarigarVani</a></h3>
-<p>Dictate parts and labour in Telugu or English, confirm the job card, then hear the amount due.</p>
-<p><sub>Python · Speech recognition</sub></p>
-<a href="https://github.com/AnanthKumar1810/KaarigarVani#readme"><b>Run the workshop demo →</b></a>
-</td>
-</tr>
-</table>
+### [API Migrant](https://github.com/AnanthKumar1810/api-migrant-ps04) &nbsp; · &nbsp; API migration
 
-## How I evaluate my work
+An invoice passes its unit test, but the billing API rejects it. The API now expects `customer_display_name`. API Migrant traces the rename to the affected Python request, proposes an edit and checks the request after the change.
 
-- **Speech recognition** · I compared two speech models on the same [24 Hindi and Telugu recordings](https://github.com/AnanthKumar1810/Interview-mirror-ai/blob/main/docs/ENGINEERING_ASR_EVALUATION_2026-11-13.md). I kept first-attempt failures and timings separate from retries. The clips contain read speech, so conversational pauses and interruptions are still open questions.
-- **Code repair** · In [AgentForge’s five-repository benchmark](https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md), I check that the original tests pass, introduce a regression and confirm that the tests catch it before evaluating a repair.
-- **Speech timing** · In [Contrastive Speech Analysis](https://github.com/AnanthKumar1810/trackc-speech-analysis), I align two recordings of the same words and compare pauses, duration and energy. Controlled audio edits let me check whether the system locates the change.
+[Try the invoice demo →](https://api-migrant-ps04.vercel.app/) &nbsp; · &nbsp; `Python` `OpenAPI`
+
+### [AgentForge](https://github.com/AnanthKumar1810/agentforge) &nbsp; · &nbsp; Code repair
+
+I introduced a regression in each of five Python repositories and checked that their tests caught it. On the November 22 rerun, **4 of 5 guided repairs** passed the full test suite. The model received the affected file, the broken fragment and the expected original code.
+
+[Inspect the benchmark →](https://github.com/AnanthKumar1810/agentforge/blob/main/docs/REPOSITORY_BENCHMARK.md) &nbsp; · &nbsp; `Ollama` `Docker` `pytest`
+
+## More experiments
+
+- **[KaarigarVani](https://github.com/AnanthKumar1810/KaarigarVani)** turns a mechanic’s spoken Telugu or English into a job card they can check before saving.
+- **[Footfall Lab](https://github.com/AnanthKumar1810/footfall-lab)** lets you replay a person’s track to see whether they crossed a counting line or turned back.
+- **[Contrastive Speech Analysis](https://github.com/AnanthKumar1810/trackc-speech-analysis)** aligns two readings of the same words to locate changes in timing, pauses and energy.
 
 <details>
-<summary><b>Explore more of my work in machine learning, developer tools and robotics</b></summary>
+<summary><b>Explore computer vision, retrieval, developer tools and robotics</b></summary>
 
 | Area | What I built |
 | --- | --- |
@@ -68,26 +49,19 @@ Right now, I’m exploring how voice assistants can give people time to think mi
 
 </details>
 
-## Technology stack
+<details>
+<summary><b>GitHub activity and contribution streak</b></summary>
 
-<table>
-<tr>
-<td width="33%" align="center"><b>Machine learning</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=py,pytorch,opencv&amp;theme=dark" alt="Python, PyTorch, OpenCV" /><br/><sub>Python, PyTorch, OpenCV</sub></td>
-<td width="33%" align="center"><b>Web and data</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=fastapi,react,sqlite&amp;theme=dark" alt="FastAPI, React, SQLite" /><br/><sub>FastAPI, React, SQLite</sub></td>
-<td width="33%" align="center"><b>Development</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=docker,git,linux&amp;theme=dark" alt="Docker, Git, Linux" /><br/><sub>Docker, Git, Linux</sub></td>
-</tr>
-</table>
 
-## GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AnanthKumar1810&amp;theme=dark&amp;hide_border=true&amp;background=091A32&amp;ring=4DEDFC&amp;fire=4DEDFC&amp;currStreakLabel=70F2FF&amp;sideLabels=BED4E6&amp;dates=BED4E6&amp;border_radius=12" width="540" alt="GitHub total contributions, current streak and longest streak" />
+  <img src="https://streak-stats.demolab.com/?user=AnanthKumar1810&amp;theme=dark&amp;hide_border=true&amp;background=080C16&amp;ring=73F9D5&amp;fire=73F9D5&amp;currStreakLabel=70F2FF&amp;sideLabels=BED4E6&amp;dates=BED4E6&amp;border_radius=12" width="540" alt="GitHub total contributions, current streak and longest streak" />
 </p>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnanthKumar1810&amp;theme=github_dark" width="100%" alt="GitHub contribution activity over the past year" />
 
-## Connect with me
+</details>
 
-I’m looking for research and engineering internships in voice AI, computer vision and AI agents. If you’re working on one of these problems, I’d like to hear how you evaluate your systems.
+---
 
-[Email me](mailto:sananthkumar3@gmail.com) or [browse my repositories](https://github.com/AnanthKumar1810?tab=repositories).
+[Email me](mailto:sananthkumar3@gmail.com) &nbsp; · &nbsp; [Browse all repositories](https://github.com/AnanthKumar1810?tab=repositories)
