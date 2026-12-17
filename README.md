@@ -51,13 +51,14 @@ I introduced a regression in each of five Python repositories and checked that t
 
 ## Technology stack
 
-<table>
-<tr>
-<td width="33%" align="center"><b>Machine learning</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=py,pytorch,opencv&amp;theme=dark" alt="Python, PyTorch, OpenCV" /><br/><sub>Python, PyTorch, OpenCV</sub></td>
-<td width="33%" align="center"><b>Web and data</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=fastapi,react,sqlite&amp;theme=dark" alt="FastAPI, React, SQLite" /><br/><sub>FastAPI, React, SQLite</sub></td>
-<td width="33%" align="center"><b>Development</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=docker,git,linux&amp;theme=dark" alt="Docker, Git, Linux" /><br/><sub>Docker, Git, Linux</sub></td>
-</tr>
-</table>
+<img src="./assets/stack-core.svg" width="100%" alt="Python, PyTorch, OpenCV, ONNX Runtime, LiveKit, WebRTC, Ollama, MCP, FastAPI, PostgreSQL, TypeScript, React, Docker, GitHub Actions, Git, Linux" />
+
+<details>
+<summary><b>More tools I’ve used in AI, web development, testing and robotics</b></summary>
+
+<img src="./assets/stack-more.svg" width="100%" alt="Hugging Face, scikit-learn, MediaPipe, LightGBM, NumPy, pandas, SciPy, Matplotlib, Jupyter, Streamlit, ChromaDB, LangChain, CrewAI, OpenAI, Anthropic, Gemini, Gnani, Sarvam, Twilio, OpenAPI, SQLite, SQLAlchemy, Pydantic, Drizzle, Node.js, Express, Next.js, JavaScript, HTML5, CSS, Tailwind CSS, Vite, Zod, pnpm, Vercel, PowerShell, pytest, Playwright, Vitest, Ruff, C++, Arduino, ESP32, ROS 2" />
+
+</details>
 
 ## GitHub activity
 
