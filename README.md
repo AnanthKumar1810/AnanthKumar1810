@@ -49,18 +49,13 @@ I introduced a regression in each of five Python repositories and checked that t
 
 </details>
 
-<details>
-<summary><b>GitHub activity and contribution streak</b></summary>
-
-
+## GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=AnanthKumar1810&amp;theme=dark&amp;hide_border=true&amp;background=080C16&amp;ring=73F9D5&amp;fire=73F9D5&amp;currStreakLabel=70F2FF&amp;sideLabels=BED4E6&amp;dates=BED4E6&amp;border_radius=12" width="540" alt="GitHub total contributions, current streak and longest streak" />
 </p>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnanthKumar1810&amp;theme=github_dark" width="100%" alt="GitHub contribution activity over the past year" />
-
-</details>
 
 ---
 
