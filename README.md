@@ -49,6 +49,16 @@ I introduced a regression in each of five Python repositories and checked that t
 
 </details>
 
+## Technology stack
+
+<table>
+<tr>
+<td width="33%" align="center"><b>Machine learning</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=py,pytorch,opencv&amp;theme=dark" alt="Python, PyTorch, OpenCV" /><br/><sub>Python, PyTorch, OpenCV</sub></td>
+<td width="33%" align="center"><b>Web and data</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=fastapi,react,sqlite&amp;theme=dark" alt="FastAPI, React, SQLite" /><br/><sub>FastAPI, React, SQLite</sub></td>
+<td width="33%" align="center"><b>Development</b><br/><br/><img height="40" src="https://skillicons.dev/icons?i=docker,git,linux&amp;theme=dark" alt="Docker, Git, Linux" /><br/><sub>Docker, Git, Linux</sub></td>
+</tr>
+</table>
+
 ## GitHub activity
 
 <p align="center">
